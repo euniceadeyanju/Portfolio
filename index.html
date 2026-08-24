@@ -1,0 +1,806 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Adeyanju Eunice Taiwo - Software Engineering Student Portfolio showcasing Level 1 frontend web development skills in HTML5, CSS3, Bootstrap 5, and Git/GitHub.">
+  <meta name="keywords" content="Adeyanju Eunice Taiwo, Software Engineer, Portfolio, Frontend Developer, HTML5, CSS3, Bootstrap 5, GitHub, Web Development">
+  <meta name="author" content="Adeyanju Eunice Taiwo">
+  
+  <title>Adeyanju Eunice  | Software Engineer Portfolio</title>
+  
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+  
+  <!-- AOS (Animate On Scroll) CSS -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ==========================================
+       HEADER & NAVIGATION BAR
+  ========================================== -->
+  <header>
+    <nav class="navbar navbar-expand-lg fixed-top navbar-custom" id="mainNav">
+      <div class="container">
+        <a class="navbar-brand navbar-brand-logo" href="#home">
+          <span class="brand-badge">AET</span>
+        </a>
+        
+        <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent" aria-controls="navbarContent" aria-expanded="false" aria-label="Toggle navigation">
+          <i class="fa-solid fa-bars-staggered text-primary fs-3"></i>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarContent">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0 gap-lg-2 mt-3 mt-lg-0">
+            <li class="nav-item">
+              <a class="nav-link nav-link-custom active" href="#home">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link nav-link-custom" href="#about">About</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link nav-link-custom" href="#skills">Skills</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link nav-link-custom" href="#projects">Projects</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link nav-link-custom" href="#contact">Contact</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ==========================================
+         HERO SECTION
+    ========================================== -->
+    <section id="home" class="hero-section">
+      <div class="container">
+        <div class="row align-items-center gy-5">
+          <div class="col-lg-7" data-aos="fade-right" data-aos-duration="1000">
+            <!-- <div class="hero-badge">
+              <span class="pulse-dot"></span> Level 1 Software Engineering Graduate
+            </div> -->
+            <h1 class="hero-title">
+              Hi, I'm <span class="highlight">Adeyanju Eunice Taiwo</span>
+            </h1>
+            <p class="hero-subtitle">
+              Software Engineer | HTML5 • CSS3 • Bootstrap • GitHub
+            </p>
+            <p class="text-muted mb-4 fs-6" style="max-width: 540px;">
+              Passionate about crafting intuitive, visually appealing, and highly responsive web experiences with clean architecture and modern frontend standards.
+            </p>
+            
+            <div class="hero-buttons">
+              <a href="#projects" class="btn-custom-primary">
+                <span>View My Work</span>
+                <i class="fa-solid fa-arrow-down-long"></i>
+              </a>
+              <a href="#contact" class="btn-custom-outline">
+                <span>Contact Me</span>
+                <i class="fa-regular fa-paper-plane"></i>
+              </a>
+            </div>
+
+            <div class="hero-socials">
+              <span class="text-muted fw-semibold me-2">Connect:</span>
+              <a href="https://github.com" target="_blank" rel="noopener" class="social-icon-link" aria-label="GitHub Profile">
+                <i class="fa-brands fa-github"></i>
+              </a>
+              <a href="https://linkedin.com" target="_blank" rel="noopener" class="social-icon-link" aria-label="LinkedIn Profile">
+                <i class="fa-brands fa-linkedin-in"></i>
+              </a>
+              <a href="mailto:adeyanjueunicetaiwo@gmail.com" class="social-icon-link" aria-label="Send Email">
+                <i class="fa-regular fa-envelope"></i>
+              </a>
+            </div>
+          </div>
+
+          <div class="col-lg-5 text-center" data-aos="fade-left" data-aos-duration="1000">
+            <div class="profile-card-wrapper">
+              <div class="profile-image-container">
+                <img src="assets/images/85895D94-ABA4-4E13-98B3-E7459D427704.PNG" alt="Adeyanju Eunice Taiwo Profile Photo" class="profile-img">
+              </div>
+              <!-- <div class="experience-badge">
+                <i class="fa-solid fa-certificate"></i>
+                <div class="badge-text text-start">
+                  <span>LEVEL 1 COMPLETE</span><br>
+                  <small class="text-muted">Software Engineering</small>
+                </div>
+              </div> -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         ABOUT ME SECTION
+    ========================================== -->
+    <section id="about" class="about-section">
+      <div class="container">
+        <div class="section-header" data-aos="fade-up">
+          <span class="section-subtitle">About Me</span>
+          <h2 class="section-title">Passionate Software <span>Engineer</span></h2>
+          <div class="title-underline"></div>
+        </div>
+
+        <div class="row gy-4 align-items-center mb-5">
+          <div class="col-lg-6" data-aos="fade-right">
+            <h3 class="fw-bold text-navy mb-3">Building Solid Foundations in Frontend Development</h3>
+            <p class="about-text">
+              Hello! I am <strong>Adeyanju Eunice Taiwo</strong>, an enthusiastic Software Engineering student who has successfully completed <strong>Level 1 Training</strong>. My journey into tech is driven by a deep curiosity for how digital experiences are constructed from scratch.
+            </p>
+            <p class="about-text">
+              During my Level 1 training, I mastered the core fundamentals of web development semantic HTML5 for solid page architecture, CSS3 for creative layouts and animations, Bootstrap 5 for fast responsive prototyping, and Git/GitHub for seamless version control.
+            </p>
+            <div class="row g-3 pt-2">
+              <div class="col-6 col-sm-4">
+                <div class="stat-box">
+                  <div class="stat-number">100+</div>
+                  <div class="stat-label">Hours Coding</div>
+                </div>
+              </div>
+              <div class="col-6 col-sm-4">
+                <div class="stat-box">
+                  <div class="stat-number">Level 1</div>
+                  <div class="stat-label">Certified</div>
+                </div>
+              </div>
+              <div class="col-12 col-sm-4">
+                <div class="stat-box">
+                  <div class="stat-number">100%</div>
+                  <div class="stat-label">Dedication</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-6" data-aos="fade-left">
+            <div class="row g-3">
+              <div class="col-12">
+                <div class="about-feature-card">
+                  <div class="feature-icon-box">
+                    <i class="fa-solid fa-code"></i>
+                  </div>
+                  <h4 class="feature-card-title">Frontend Fundamentals</h4>
+                  <p class="text-muted mb-0">Strong mastery of HTML5 semantic structure, clean markup standards, and accessible web page layouts.</p>
+                </div>
+              </div>
+              <div class="col-12">
+                <div class="about-feature-card">
+                  <div class="feature-icon-box">
+                    <i class="fa-solid fa-code-branch"></i>
+                  </div>
+                  <h4 class="feature-card-title">Version Control & Collaboration</h4>
+                  <p class="text-muted mb-0">Proficient in Git commands, repository workflows, commit hygiene, and publishing projects via GitHub.</p>
+                </div>
+              </div>
+              <div class="col-12">
+                <div class="about-feature-card">
+                  <div class="feature-icon-box">
+                    <i class="fa-solid fa-mobile-screen-button"></i>
+                  </div>
+                  <h4 class="feature-card-title">Responsive Design</h4>
+                  <p class="text-muted mb-0">Creating seamless multi-device layouts using CSS Flexbox, Grid, media queries, and Bootstrap 5 grids.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         SKILLS SECTION
+    ========================================== -->
+    <section id="skills" class="skills-section section-bg-alt">
+      <div class="container">
+        <div class="section-header" data-aos="fade-up">
+          <span class="section-subtitle">Technical Competencies</span>
+          <h2 class="section-title">My Level 1 <span>Tech Stack</span></h2>
+          <div class="title-underline"></div>
+        </div>
+
+        <div class="row g-4">
+          <!-- Skill Card 1: HTML5 -->
+          <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="100">
+            <div class="skill-card">
+              <div class="skill-header">
+                <div class="skill-title-group">
+                  <i class="fa-brands fa-html5 skill-icon html5"></i>
+                  <h3 class="skill-name">HTML5</h3>
+                </div>
+                <span class="skill-percentage">90%</span>
+              </div>
+              <p class="skill-desc">Semantic markup, accessibility standard forms, and modern web page structuring.</p>
+              <div class="progress-custom">
+                <div class="progress-bar-custom" data-progress="90"></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Skill Card 2: CSS3 -->
+          <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="200">
+            <div class="skill-card">
+              <div class="skill-header">
+                <div class="skill-title-group">
+                  <i class="fa-brands fa-css3-alt skill-icon css3"></i>
+                  <h3 class="skill-name">CSS3</h3>
+                </div>
+                <span class="skill-percentage">85%</span>
+              </div>
+              <p class="skill-desc">Flexbox, Grid layout systems, custom styling, keyframes, and smooth transitions.</p>
+              <div class="progress-custom">
+                <div class="progress-bar-custom" data-progress="85"></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Skill Card 3: Bootstrap 5 -->
+          <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="300">
+            <div class="skill-card">
+              <div class="skill-header">
+                <div class="skill-title-group">
+                  <i class="fa-brands fa-bootstrap skill-icon bootstrap"></i>
+                  <h3 class="skill-name">Bootstrap 5</h3>
+                </div>
+                <span class="skill-percentage">85%</span>
+              </div>
+              <p class="skill-desc">Responsive grid containers, modal popups, navbars, and rapid UI component building.</p>
+              <div class="progress-custom">
+                <div class="progress-bar-custom" data-progress="85"></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Skill Card 4: Git & GitHub -->
+          <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="400">
+            <div class="skill-card">
+              <div class="skill-header">
+                <div class="skill-title-group">
+                  <i class="fa-brands fa-github skill-icon github"></i>
+                  <h3 class="skill-name">Git & GitHub</h3>
+                </div>
+                <span class="skill-percentage">80%</span>
+              </div>
+              <p class="skill-desc">Version tracking, branching, commits, GitHub Pages hosting, and collaborative repositories.</p>
+              <div class="progress-custom">
+                <div class="progress-bar-custom" data-progress="80"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         PROJECTS SECTION
+    ========================================== -->
+    <section id="projects" class="projects-section">
+      <div class="container">
+        <div class="section-header" data-aos="fade-up">
+          <span class="section-subtitle">My Portfolio</span>
+          <h2 class="section-title">Level 1 <span>Featured Projects</span></h2>
+          <div class="title-underline"></div>
+        </div>
+
+        <div class="row g-4">
+          <!-- Project 1 -->
+          <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="100">
+            <div class="project-card">
+              <div class="project-img-wrapper">
+                <img src="assets/images/Screenshot 2026-08-10 at 14.29.12.png" alt="Developer Portfolio Website">
+                <div class="project-overlay">
+                  <a href="#home" class="project-overlay-btn" title="Live Preview">
+                    <i class="fa-solid fa-eye"></i>
+                  </a>
+                  <a href="https://github.com" target="_blank" rel="noopener" class="project-overlay-btn" title="View Source Code">
+                    <i class="fa-brands fa-github"></i>
+                  </a>
+                </div>
+              </div>
+              <div class="project-body">
+                <h3 class="project-title">Opay Financial WEb App</h3>
+                <p class="project-desc">
+                  A modern single-page developer portfolio website built with clean semantic HTML5 and CSS3 variable styling.
+                </p>
+                <div class="project-badges">
+                  <span class="badge-tech">HTML5</span>
+                  <span class="badge-tech">CSS3</span>
+                  <!-- <span class="badge-tech">Bootstrap 5</span> -->
+                  <!-- <span class="badge-tech">AOS</span> -->
+                </div>
+                <div class="project-footer-btns">
+                  <a href="https://euniceadeyanju.github.io/OPAY2/" class="btn btn-custom-primary btn-project-sm">
+                    <i class="fa-solid fa-globe"></i>View project
+                  </a>
+                  <a href="https://github.com/euniceadeyanju/OPAY2" target="_blank" rel="noopener" class="btn btn-custom-outline btn-project-sm">
+                    <i class="fa-brands fa-github"></i> GitHub
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 2 -->
+          <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="200">
+            <div class="project-card">
+              <div class="project-img-wrapper">
+                <img src="assets/images/Screenshot 2026-08-10 at 14.34.53.png" alt="Tech Product Landing Page">
+                <div class="project-overlay">
+                  <a href="#" data-bs-toggle="modal" data-bs-target="#projectModal2" class="project-overlay-btn" title="Quick View">
+                    <i class="fa-solid fa-eye"></i>
+                  </a>
+                  <a href="https://github.com" target="_blank" rel="noopener" class="project-overlay-btn" title="View Source Code">
+                    <i class="fa-brands fa-github"></i>
+                  </a>
+                </div>
+              </div>
+              <div class="project-body">
+                <h3 class="project-title">Palmpay Financial WEb App</h3>
+                <p class="project-desc">
+                  A high-converting product landing page designed with Flexbox and Grid layouts, featuring call-to-action buttons and pricing cards.
+                </p>
+                <div class="project-badges">
+                  <span class="badge-tech">HTML5</span>
+                  <span class="badge-tech">CSS3</span>
+                  <!-- <span class="badge-tech">Bootstrap</span> -->
+                </div>
+
+                 <div class="project-footer-btns">
+                  <a href="https://euniceadeyanju.github.io/Palmpay/" class="btn btn-custom-primary btn-project-sm">
+                    <i class="fa-solid fa-globe"></i>View project
+                  </a>
+                  <a href="https://github.com/euniceadeyanju/Palmpay" target="_blank" rel="noopener" class="btn btn-custom-outline btn-project-sm">
+                    <i class="fa-brands fa-github"></i> GitHub
+                  </a>
+                </div>
+                <!-- <div class="project-footer-btns">
+                  <a href="https://euniceadeyanju.github.io/Palmpay/" data-bs-toggle="modal" data-bs-target="#projectModal2" class="btn btn-custom-primary btn-project-sm">
+                    <i class="fa-solid fa-globe"></i> View project
+                  </a>
+                  <a href="https://github.com/euniceadeyanju/Palmpay" target="_blank" rel="noopener" class="btn btn-custom-outline btn-project-sm">
+                    <i class="fa-brands fa-github"></i> GitHub
+                  </a>
+                </div> -->
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 3 -->
+          <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="300">
+            <div class="project-card">
+              <div class="project-img-wrapper">
+                <img src="assets/images/Screenshot 2026-08-10 at 14.31.10.png" alt="">
+                <div class="project-overlay">
+                  <a href="#" data-bs-toggle="modal" data-bs-target="#projectModal3" class="project-overlay-btn" title="Quick View">
+                    <i class="fa-solid fa-eye"></i>
+                  </a>
+                  <a href="https://github.com" target="_blank" rel="noopener" class="project-overlay-btn" title="View Source Code">
+                    <i class="fa-brands fa-github"></i>
+                  </a>
+                </div>
+              </div>
+              <div class="project-body">
+                <h3 class="project-title">Netflix</h3>
+                <p class="project-desc">
+                  A curated collection of essential UI components including modal dialogs, tabbed interfaces, responsive card grids, and interactive form feedback mechanisms.
+                </p>
+                <div class="project-badges">
+                  <span class="badge-tech">HTML5</span>
+                  <span class="badge-tech">CSS3</span>
+                  <!-- <span class="badge-tech">JavaScript</span> -->
+                </div>
+                <div class="project-footer-btns">
+                  <a href="https://euniceadeyanju.github.io/Netflix/" class="btn btn-custom-primary btn-project-sm">
+                    <i class="fa-solid fa-globe"></i>View project
+                  </a>
+                  <a href="https://github.com/euniceadeyanju/Netflix" target="_blank" rel="noopener" class="btn btn-custom-outline btn-project-sm">
+                    <i class="fa-brands fa-github"></i> GitHub
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 4 -->
+          <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="400">
+            <div class="project-card">
+              <div class="project-img-wrapper">
+                <img src="assets/images/Screenshot 2026-08-10 at 14.33.56.png" alt="E-Commerce Product Gallery">
+                <div class="project-overlay">
+                  <a href="#" data-bs-toggle="modal" data-bs-target="#projectModal4" class="project-overlay-btn" title="Quick View">
+                    <i class="fa-solid fa-eye"></i>
+                  </a>
+                  <a href="https://github.com" target="_blank" rel="noopener" class="project-overlay-btn" title="View Source Code">
+                    <i class="fa-brands fa-github"></i>
+                  </a>
+                </div>
+              </div>
+              <div class="project-body">
+                <h3 class="project-title">Web.dev</h3>
+                <p class="project-desc">
+                 A cloned web development page built with HTML and CSS, focusing on card layouts, spacing, typography, buttons, and responsive styling.
+                </p>
+                <div class="project-badges">
+                  <span class="badge-tech">HTML5</span>
+                  <span class="badge-tech">CSS3</span>
+                  <!-- <span class="badge-tech">Bootstrap 5</span> -->
+                </div>
+                <div class="project-footer-btns">
+                  <a href="https://euniceadeyanju.github.io/web.dev/" class="btn btn-custom-primary btn-project-sm">
+                    <i class="fa-solid fa-globe"></i>View project
+                  </a>
+                  <a href="https://github.com/euniceadeyanju/web.dev" target="_blank" rel="noopener" class="btn btn-custom-outline btn-project-sm">
+                    <i class="fa-brands fa-github"></i> GitHub
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 5 -->
+          <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="500">
+            <div class="project-card">
+              <div class="project-img-wrapper">
+                <img src="assets/images/Screenshot 2026-08-10 at 14.33.04.png" alt="Developer Documentation Hub">
+                <div class="project-overlay">
+                  <a href="#" data-bs-toggle="modal" data-bs-target="#projectModal5" class="project-overlay-btn" title="Quick View">
+                    <i class="fa-solid fa-eye"></i>
+                  </a>
+                  <a href="https://github.com" target="_blank" rel="noopener" class="project-overlay-btn" title="View Source Code">
+                    <i class="fa-brands fa-github"></i>
+                  </a>
+                </div>
+              </div>
+              <div class="project-body">
+                <h3 class="project-title">Printivo</h3>
+                <p class="project-desc">
+                  A recreated technical documentation webpage using HTML and CSS, with structured sections, navigation, typography, and organized content layouts.
+                </p>
+                <div class="project-badges">
+                  <span class="badge-tech">HTML5</span>
+                  <span class="badge-tech">CSS3</span>
+                  <!-- <span class="badge-tech">Git/GitHub</span> -->
+                </div>
+                <div class="project-footer-btns">
+                  <a href="https://euniceadeyanju.github.io/Printivo/" class="btn btn-custom-primary btn-project-sm">
+                    <i class="fa-solid fa-globe"></i>View project
+                  </a>
+                  <a href="https://github.com/euniceadeyanju/Printivo" target="_blank" rel="noopener" class="btn btn-custom-outline btn-project-sm">
+                    <i class="fa-brands fa-github"></i> GitHub
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 6 -->
+          <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="600">
+            <div class="project-card">
+              <div class="project-img-wrapper">
+                <img src="assets/images/Screenshot 2026-08-10 at 14.31.53.png" alt="Task & Goal Dashboard">
+                <div class="project-overlay">
+                  <a href="#" data-bs-toggle="modal" data-bs-target="#projectModal6" class="project-overlay-btn" title="Quick View">
+                    <i class="fa-solid fa-eye"></i>
+                  </a>
+                  <a href="https://github.com" target="_blank" rel="noopener" class="project-overlay-btn" title="View Source Code">
+                    <i class="fa-brands fa-github"></i>
+                  </a>
+                </div>
+              </div>
+              <div class="project-body">
+                <h3 class="project-title">Google Analytics</h3>
+                <p class="project-desc">
+                  A cloned analytics interface created with HTML and CSS, focusing on dashboard-style layouts, cards, navigation, typography, and visual elements.
+                </p>
+                <div class="project-badges">
+                  <span class="badge-tech">HTML5</span>
+                  <!-- <span class="badge-tech">Bootstrap 5</span> -->
+                  <span class="badge-tech">CSS3</span>
+                </div>
+                <div class="project-footer-btns">
+                  <a href="https://euniceadeyanju.github.io/Google-Analytics/" class="btn btn-custom-primary btn-project-sm">
+                    <i class="fa-solid fa-globe"></i>View project
+                  </a>
+                  <a href="https://github.com/euniceadeyanju/Google-Analytics" target="_blank" rel="noopener" class="btn btn-custom-outline btn-project-sm">
+                    <i class="fa-brands fa-github"></i> GitHub
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         CONTACT SECTION
+    ========================================== -->
+    <section id="contact" class="contact-section section-bg-alt">
+      <div class="container">
+        <div class="section-header" data-aos="fade-up">
+          <span class="section-subtitle">Get In Touch</span>
+          <h2 class="section-title">Let's Connect & <span>Build Together</span></h2>
+          <div class="title-underline"></div>
+        </div>
+
+        <div class="row g-4">
+          <!-- Left Column: Contact Info Cards -->
+          <div class="col-lg-5" data-aos="fade-right">
+            <div class="contact-info-card">
+              <h3 class="fw-bold text-navy mb-4">Contact Information</h3>
+              <p class="text-muted mb-4">
+                I am open to software engineering opportunities, internships, project collaborations, and frontend challenges. Feel free to send a message!
+              </p>
+
+              <div class="contact-item">
+                <div class="contact-icon">
+                  <i class="fa-regular fa-envelope"></i>
+                </div>
+                <div class="contact-details">
+                  <h5>Email Address</h5>
+                  <p><a href="mailto:adeyanjueunicetaiwo@gmail.com" class="text-decoration-none text-muted">adeyanjueunice2022@gmail.com</a></p>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <div class="contact-icon">
+                  <i class="fa-solid fa-location-dot"></i>
+                </div>
+                <div class="contact-details">
+                  <h5>Location</h5>
+                  <p>Nigeria • Available for Remote & Onsite</p>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <div class="contact-icon">
+                  <i class="fa-brands fa-github"></i>
+                </div>
+                <div class="contact-details">
+                  <h5>GitHub Repository</h5>
+                  <p><a href="https://github.com" target="_blank" rel="noopener" class="text-decoration-none text-muted">github.com/adeyanjueunice2022-stack</a></p>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <div class="contact-icon">
+                  <i class="fa-brands fa-linkedin-in"></i>
+                </div>
+                <div class="contact-details">
+                  <h5>LinkedIn Profile</h5>
+                  <p><a href="https://linkedin.com" target="_blank" rel="noopener" class="text-decoration-none text-muted">linkedin.com/in/adeyanju-eunice</a></p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column: Interactive Form -->
+          <div class="col-lg-7" data-aos="fade-left">
+            <div class="contact-form-card">
+              <div id="formToast" class="form-feedback-toast"></div>
+
+              <form id="contactForm" novalidate>
+                <div class="row g-3">
+                  <div class="col-md-6">
+                    <label for="formName" class="form-label-custom">Your Name <span class="text-danger">*</span></label>
+                    <input type="text" class="form-control-custom" id="formName" placeholder="e.g. Jane Doe" required>
+                  </div>
+                  <div class="col-md-6">
+                    <label for="formEmail" class="form-label-custom">Your Email <span class="text-danger">*</span></label>
+                    <input type="email" class="form-control-custom" id="formEmail" placeholder="name@example.com" required>
+                  </div>
+                  <div class="col-12">
+                    <label for="formSubject" class="form-label-custom">Subject</label>
+                    <input type="text" class="form-control-custom" id="formSubject" placeholder="Project Inquiry / Opportunity">
+                  </div>
+                  <div class="col-12">
+                    <label for="formMessage" class="form-label-custom">Your Message <span class="text-danger">*</span></label>
+                    <textarea class="form-control-custom" id="formMessage" rows="5" placeholder="Write your message here..." required></textarea>
+                  </div>
+                  <div class="col-12 mt-4">
+                    <button type="submit" class="btn-custom-primary w-100 justify-content-center">
+                      <span>Send Message</span>
+                      <i class="fa-regular fa-paper-plane me-0 ms-1"></i>
+                    </button>
+                  </div>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==========================================
+       FOOTER
+  ========================================== -->
+  <footer class="footer-custom">
+    <div class="container">
+      <div class="row gy-4 align-items-center">
+        <div class="col-lg-6 text-center text-lg-start">
+          <div class="footer-brand">Adeyanju Eunice Taiwo</div>
+          <p class="footer-desc">
+            Software Engineering Student • Dedicated to clean frontend craft, accessible user interfaces, and responsive web technology.
+          </p>
+        </div>
+        <div class="col-lg-6 d-flex justify-content-center justify-content-lg-end">
+          <div class="footer-socials">
+            <a href="https://github.com" target="_blank" rel="noopener" class="footer-social-link" aria-label="GitHub">
+              <i class="fa-brands fa-github"></i>
+            </a>
+            <a href="https://linkedin.com" target="_blank" rel="noopener" class="footer-social-link" aria-label="LinkedIn">
+              <i class="fa-brands fa-linkedin-in"></i>
+            </a>
+            <a href="mailto:adeyanjueunice2022@gmail.com" class="footer-social-link" aria-label="Email">
+              <i class="fa-regular fa-envelope"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p class="mb-0">
+          © 2026 Adeyanju Eunice Taiwo. Built with HTML, CSS & Bootstrap. All rights reserved.
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scroll to Top Button -->
+  <a href="#home" class="back-to-top" aria-label="Scroll to top">
+    <i class="fa-solid fa-arrow-up"></i>
+  </a>
+
+  <!-- Project 2 Modal -->
+  <div class="modal fade" id="projectModal2" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content border-0 shadow-lg">
+        <div class="modal-header border-0 pb-0">
+          <h5 class="modal-title fw-bold text-navy">Tech Landing Page Showcase</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body p-4">
+          <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800&q=80" alt="Project Preview" class="img-fluid rounded mb-3">
+          <p class="text-muted">
+            This project demonstrates a responsive landing page built with semantic HTML5 and CSS Flexbox/Grid systems. It includes CTA sections, feature highlights, and responsive navigation for mobile and desktop screens.
+          </p>
+          <div class="d-flex gap-2">
+            <span class="badge-tech">HTML5</span>
+            <span class="badge-tech">CSS Flexbox</span>
+            <span class="badge-tech">Bootstrap Grid</span>
+          </div>
+        </div>
+        <div class="modal-footer border-0">
+          <button type="button" class="btn btn-secondary rounded-pill" data-bs-dismiss="modal">Close</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Project 3 Modal -->
+  <div class="modal fade" id="projectModal3" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content border-0 shadow-lg">
+        <div class="modal-header border-0 pb-0">
+          <h5 class="modal-title fw-bold text-navy">Interactive UI Components Studio</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body p-4">
+          <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80" alt="Project Preview" class="img-fluid rounded mb-3">
+          <p class="text-muted">
+            A sandbox of modular user interface components including dynamic progress meters, animated button states, responsive form fields, and modal dialogs designed during Level 1 software engineering coursework.
+          </p>
+          <div class="d-flex gap-2">
+            <span class="badge-tech">HTML5</span>
+            <span class="badge-tech">CSS3</span>
+            <span class="badge-tech">JavaScript</span>
+          </div>
+        </div>
+        <div class="modal-footer border-0">
+          <button type="button" class="btn btn-secondary rounded-pill" data-bs-dismiss="modal">Close</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Project 4 Modal -->
+  <div class="modal fade" id="projectModal4" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content border-0 shadow-lg">
+        <div class="modal-header border-0 pb-0">
+          <h5 class="modal-title fw-bold text-navy">E-Commerce Product Showcase</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body p-4">
+          <img src="https://images.unsplash.com/photo-1522542550221-31fd19575a2d?auto=format&fit=crop&w=800&q=80" alt="Project Preview" class="img-fluid rounded mb-3">
+          <p class="text-muted">
+            This project focuses on responsive web layout techniques for digital commerce. It includes product filtering UI elements, styled badges, responsive image grids, and pricing tables built purely with clean HTML5 and Bootstrap 5 styling.
+          </p>
+          <div class="d-flex gap-2">
+            <span class="badge-tech">HTML5</span>
+            <span class="badge-tech">CSS Grid</span>
+            <span class="badge-tech">Bootstrap 5</span>
+          </div>
+        </div>
+        <div class="modal-footer border-0">
+          <button type="button" class="btn btn-secondary rounded-pill" data-bs-dismiss="modal">Close</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Project 5 Modal -->
+  <div class="modal fade" id="projectModal5" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content border-0 shadow-lg">
+        <div class="modal-header border-0 pb-0">
+          <h5 class="modal-title fw-bold text-navy">Developer Knowledge Portal</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body p-4">
+          <img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=800&q=80" alt="Project Preview" class="img-fluid rounded mb-3">
+          <p class="text-muted">
+            A comprehensive reference portal documenting Level 1 concepts in Git branching, GitHub pull requests, HTML syntax, and Bootstrap layout strategies with clean code snippet containers and responsive sidebars.
+          </p>
+          <div class="d-flex gap-2">
+            <span class="badge-tech">HTML5</span>
+            <span class="badge-tech">CSS3</span>
+            <span class="badge-tech">Git/GitHub</span>
+          </div>
+        </div>
+        <div class="modal-footer border-0">
+          <button type="button" class="btn btn-secondary rounded-pill" data-bs-dismiss="modal">Close</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Project 6 Modal -->
+  <div class="modal fade" id="projectModal6" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content border-0 shadow-lg">
+        <div class="modal-header border-0 pb-0">
+          <h5 class="modal-title fw-bold text-navy">Software Engineering Dashboard</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body p-4">
+          <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=800&q=80" alt="Project Preview" class="img-fluid rounded mb-3">
+          <p class="text-muted">
+            A responsive admin dashboard prototype incorporating modular layout components, progress indicators, status metric cards, and sleek hover state styling built using Bootstrap 5 and custom CSS.
+          </p>
+          <div class="d-flex gap-2">
+            <span class="badge-tech">HTML5</span>
+            <span class="badge-tech">Bootstrap 5</span>
+            <span class="badge-tech">CSS Flexbox</span>
+          </div>
+        </div>
+        <div class="modal-footer border-0">
+          <button type="button" class="btn btn-secondary rounded-pill" data-bs-dismiss="modal">Close</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bootstrap 5 JS Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  
+  <!-- AOS (Animate On Scroll) JS -->
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  
+  <!-- Main Custom JS -->
+  <script src="js/main.js"></script>
+</body>
+</html>
